@@ -1,0 +1,63 @@
+color:
+  palette:
+    aqua: "#85ced1"
+    ink: "#173a3e"
+    teal: "#17656b"
+    teal-dark: "#103f43"
+    muted: "#526e71"
+    line: "#d7e5e3"
+    aqua-wash: "#f1f8f7"
+    aqua-active: "#d7eeed"
+    eyebrow: "#32676b"
+    subtitle: "#326168"
+    hero-line: "#c7dfdd"
+    class-day: "#f1f9f8"
+    calendar-heading: "#f7faf9"
+    outside-course: "#fafbfb"
+    outside-date: "#6a7b7d"
+    deadline: "#a34a34"
+    deadline-text: "#843a28"
+    white: "#ffffff"
+  foreground: ink
+  background: white
+  primary: teal
+  secondary: muted
+  danger: deadline
+  light: aqua-wash
+  dark: ink
+
+typography:
+  fonts:
+    - family: Atkinson Hyperlegible
+      source: file
+      files:
+        - path: fonts/atkinson-hyperlegible-regular.ttf
+          weight: 400
+          style: normal
+        - path: fonts/atkinson-hyperlegible-bold.ttf
+          weight: 700
+          style: normal
+        - path: fonts/atkinson-hyperlegible-italic.ttf
+          weight: 400
+          style: italic
+        - path: fonts/atkinson-hyperlegible-bold-italic.ttf
+          weight: 700
+          style: italic
+  base:
+    family: Atkinson Hyperlegible
+    size: 1rem
+  headings:
+    family: Atkinson Hyperlegible
+    weight: 700
+    color: ink
+  link:
+    color: teal
+
+defaults:
+  bootstrap:
+    defaults:
+      link-hover-color: $brand-teal-dark
+      sidebar-bg: $brand-aqua-wash
+      sidebar-fg: $brand-ink
+      sidebar-hl: $brand-teal
+      border-color: $brand-line

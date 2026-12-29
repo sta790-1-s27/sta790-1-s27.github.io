@@ -1,5 +1,6 @@
 ---
-title: 'STA 790: Teaching Statistics and Data Science in the Age of AI: Content, Pedagogy, and Practice'
+title: 'STA 790: Teaching Statistics and Data Science in the Age of AI'
+subtitle: 'Content, Pedagogy, and Practice'
 body-classes: course-home
 page-layout: full
 sidebar: course
@@ -11,6 +12,10 @@ STA 790 / Spring 2027
 :::
 
 # {{< meta title >}} {#course-title .unnumbered}
+
+::: {.course-subtitle}
+{{< meta subtitle >}}
+:::
 
 ::: {.course-details}
 ::: {.course-detail}
@@ -25,13 +30,13 @@ STA 790 / Spring 2027
 
 ::: {.course-detail}
 [Where]{.detail-label}
-**Duke University**
+**Old Chem 025**
 :::
 :::
 :::
 
 ::: {.schedule-heading}
-## Course calendar
+## Schedule
 
 January–February 2027
 :::
@@ -41,10 +46,10 @@ January–February 2027
 Scroll horizontally to see the full week on smaller screens.
 :::
 
-::: {.calendar-scroll role="region" aria-label="Course calendar" aria-describedby="calendar-help" tabindex="0"}
+::: {.calendar-scroll role="region" aria-label="Schedule" aria-describedby="calendar-help" tabindex="0"}
 ::: {.course-calendar start="2027-01-08" end="2027-02-19"}
 ::: {.calendar-caption}
-Course calendar, January 8 – February 19, 2027. Weeks run Monday through Friday. Classes meet Fridays, 10:05 AM–11:20 AM.
+Schedule, January 8 – February 19, 2027. Weeks run Monday through Friday. Classes meet Fridays, 10:05 AM–11:20 AM.
 :::
 
 ::: {.calendar-event date="2027-01-08"}

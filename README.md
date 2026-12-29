@@ -30,7 +30,9 @@ shared by the calendar and full reading citations.
 The other source files control presentation:
 
 - `_quarto.yml`: site navigation, metadata, footer, and build settings.
-- `theme.scss` and `styles.css`: colors and layout.
+- `_brand.yml`: color palette, typography, and bundled font definitions.
+- `styles.css`: course layout and responsive sizing.
+- `fonts/`: bundled Atkinson Hyperlegible font files and their license.
 - `filters/course.lua`: a small layout filter that arranges dated Markdown blocks
   into calendar rows. It contains no course descriptions or reading information.
 
@@ -68,7 +70,17 @@ Dark teal text and pale aqua surfaces complement the accent.
 
 ## Publish
 
-The included GitHub Actions workflow builds and publishes the website on pushes
-to `main`. In the repository's **Settings → Pages**, choose **GitHub Actions**
-as the source. Commit and push the source files to trigger publication.
-The generated `_site/` folder is intentionally ignored by Git.
+The included GitHub Actions workflow renders the website into `_site/` and
+publishes that directory on pushes to `main`. The generated `_site/` folder is
+intentionally ignored by Git.
+
+1. Open the repository's [Pages settings](https://github.com/sta790-1-s27/sta790-1-s27.github.io/settings/pages).
+2. Under **Build and deployment → Source**, select **GitHub Actions**.
+3. Open [Publish course website](https://github.com/sta790-1-s27/sta790-1-s27.github.io/actions/workflows/publish.yml)
+   and select **Run workflow**, or push a commit to `main`.
+
+If the live site displays this README, check the Pages source setting. With
+**Deploy from a branch** enabled, GitHub's automatic Jekyll deployment can run
+alongside the Quarto workflow and overwrite its output. The publishing workflow
+checks for this configuration and stops with a specific error when it is found.
+Keep `_quarto.yml`'s `output-dir` and the workflow's artifact `path` in sync.
