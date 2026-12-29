@@ -10,7 +10,8 @@ project:
     - fonts/
 
 website:
-  title: STA 790-1
+  title: STA 790-1 - Spring 2027
+  favicon: sta790-logo-hex.png
   llms-txt: true
   draft-mode: unlinked
   site-url: https://sta790-1-s27.github.io

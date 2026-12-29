@@ -1,5 +1,6 @@
 ---
 title: "Teaching Statistics and Data Science in the Age of AI"
+pagetitle: STA 790-1 - Spring 2027
 subtitle: "Content, Pedagogy, and Practice"
 body-classes: course-home
 page-layout: full
