@@ -91,3 +91,7 @@ If the live site displays this README, check the Pages source setting. With
 alongside the Quarto workflow and overwrite its output. The publishing workflow
 checks for this configuration and stops with a specific error when it is found.
 Keep `_quarto.yml`'s `output-dir` and the workflow's artifact `path` in sync.
+
+The workflow waits 60 seconds after uploading to allow GitHub's artifact listing
+to catch up before deployment. Each run attempt uses a unique artifact name,
+so retrying the workflow does not leave duplicate names for deployment to resolve.
