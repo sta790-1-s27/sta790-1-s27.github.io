@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+
+website:
+  title: 'STA 790'
+  site-url: https://sta790-1-s27.github.io
+  description: 'STA 790: Teaching Statistics and Data Science in the Age of AI: Content, Pedagogy, and Practice. Spring 2027, Duke University.'
+  search: true
+  sidebar:
+    id: course
+    title: 'STA 790 <span class="sidebar-term">Spring 2027 · Duke University</span>'
+    style: docked
+    background: '#f1f8f7'
+    border: true
+    collapse-level: 2
+    contents:
+      - text: Schedule
+        href: index.qmd#course-calendar
+      - section: Course information
+        contents:
+          - text: Overview
+            href: index.qmd#overview
+          - text: Syllabus
+            href: index.qmd#syllabus
+      - section: Course materials
+        contents:
+          - text: Readings
+            href: index.qmd#readings
+          - text: Assignments
+            href: index.qmd#assignments
+  page-footer:
+    left: 'STA 790 · Spring 2027 · Duke University'
+    right: 'Built with [Quarto](https://quarto.org)'
+
+format:
+  html:
+    theme:
+      - cosmo
+      - theme.scss
+    css: styles.css
+    toc: false
+    lang: en
+    anchor-sections: false
+    grid:
+      sidebar-width: 235px
+      body-width: 1250px
+      margin-width: 0px
+      gutter-width: 2rem
+
+filters:
+  - filters/course.lua

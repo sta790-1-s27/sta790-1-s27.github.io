@@ -1,0 +1,296 @@
+---
+title: 'STA 790: Teaching Statistics and Data Science in the Age of AI: Content, Pedagogy, and Practice'
+body-classes: course-home
+page-layout: full
+sidebar: course
+---
+
+::: {.course-hero aria-labelledby="course-title"}
+::: {.course-eyebrow}
+STA 790 / Spring 2027
+:::
+
+# {{< meta title >}} {#course-title .unnumbered}
+
+::: {.course-details}
+::: {.course-detail}
+[When]{.detail-label}
+**Fridays · 10:05 AM–11:20 AM**
+:::
+
+::: {.course-detail}
+[Dates]{.detail-label}
+**January 8 – February 19, 2027**
+:::
+
+::: {.course-detail}
+[Where]{.detail-label}
+**Duke University**
+:::
+:::
+:::
+
+::: {.schedule-heading}
+## Course calendar
+
+January–February 2027
+:::
+
+<!-- Edit the dated Markdown blocks below to update the calendar. -->
+::: {.calendar-scroll-hint #calendar-help}
+Scroll horizontally to see the full week on smaller screens.
+:::
+
+::: {.calendar-scroll role="region" aria-label="Course calendar" aria-describedby="calendar-help" tabindex="0"}
+::: {.course-calendar start="2027-01-08" end="2027-02-19"}
+::: {.calendar-caption}
+Course calendar, January 8 – February 19, 2027. Weeks run Monday through Friday. Classes meet Fridays, 10:05 AM–11:20 AM.
+:::
+
+::: {.calendar-event date="2027-01-08"}
+**AI in education**
+
+- [MIT 2026][mit-2026]
+  [Discussant: Mine]{.reading-discussant}
+:::
+
+::: {.calendar-event date="2027-01-15"}
+**Learning and expertise**
+
+- [An et al. 2026][an-et-al-2026]
+  [Discussant: Mine]{.reading-discussant}
+- [Lopez-Miranda et al. 2026][lopez-miranda-et-al-2026]
+  [Discussant: Mine]{.reading-discussant}
+:::
+
+::: {.calendar-event .deadline-event date="2027-01-21"}
+**Due**
+
+[AI policy draft](#ai-policy)
+
+[12:00 PM]{.deadline-time}
+:::
+
+::: {.calendar-event date="2027-01-22"}
+**Reasoning and instructional design**
+
+- [Rao et al. 2026][rao-et-al-2026]
+  [Discussant: Student 3]{.reading-discussant}
+- [Yarnall et al. 2026][yarnall-et-al-2026]
+  [Discussant: Student 4]{.reading-discussant}
+:::
+
+::: {.calendar-event date="2027-01-29"}
+**Teaching statistical computing**
+
+- [Hassan et al. 2025][hassan-et-al-2025]
+  [Discussant: Student 1]{.reading-discussant}
+- [Bien & Mukherjee 2025][bien-mukherjee-2025]
+  [Discussant: Student 3]{.reading-discussant}
+:::
+
+::: {.calendar-event .deadline-event date="2027-02-04"}
+**Due**
+
+[Teaching piece draft](#teaching-piece)
+
+[12:00 PM]{.deadline-time}
+:::
+
+::: {.calendar-event date="2027-02-05"}
+**Writing and assessment**
+
+- [DeLuca et al. 2025][deluca-et-al-2025]
+  [Discussant: Student 2]{.reading-discussant}
+- [Challen & Zilles 2026][challen-zilles-2026]
+  [Discussant: Student 4]{.reading-discussant}
+
+[Peer feedback](#peer-review)
+:::
+
+::: {.calendar-event date="2027-02-12"}
+**Responsible AI collaboration**
+
+- [Herdağdelen et al. 2026][herdagdelen-et-al-2026]
+  [Discussant: Student 1]{.reading-discussant}
+- [Levine 2026][levine-2026]
+  [Discussant: Student 2]{.reading-discussant}
+:::
+
+::: {.calendar-event .deadline-event date="2027-02-18"}
+**Due**
+
+[Final teaching portfolio](#final-portfolio)
+
+[12:00 PM]{.deadline-time}
+:::
+
+::: {.calendar-event date="2027-02-19"}
+**Curriculum and professional practice**
+
+- [Delaney et al. 2026][delaney-et-al-2026]
+  [Discussant: Mine]{.reading-discussant}
+
+[Revisit MIT recommendations][revisit-mit-recommendations]
+:::
+:::
+:::
+
+## Syllabus {#syllabus}
+
+In this special topics mini course, we will discuss (and practice!) teaching statistics and data science in the age of AI. We will draw on research in statistics education, computing education, and the learning sciences to examine how students develop expertise and how AI tools can support or interfere with that process. Topics include setting learning goals, developing statistical reasoning, scaffolding statistical computing, teaching writing, designing assessments, using AI responsibly, and preparing students for professional practice. We will begin with broad questions about AI in education, examine them through statistics and data science teaching, and return to implications for courses and institutions.
+
+The course will meet Fridays January 8, 15, 22, and 29 and February 5, 12, and 19, 2027, from 10:05–11:20 AM. Meetings will combine discussion of recent papers with opportunities to critique and design classroom activities and assessments. Participants will connect the readings to their own teaching interests and consider how they would adapt these ideas for different students and course settings.
+
+## Readings {#readings}
+
+Mine will serve as discussant at the first, second, and last meetings. Two students will serve as discussants at each remaining meeting, one per paper. Each student will discuss two papers during the course, with a different partner each time.
+
+::: {.reading-list}
+
+### January 8 — AI in education {#readings-2027-01-08}
+
+1. [MIT (2026): Report of the Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training — Sections 1–2 (Introduction and Guiding Principles)][mit-2026]
+
+   **Discussant:** Mine
+
+### January 15 — Learning and expertise {#readings-2027-01-15}
+
+1. [An et al. (2026, manuscript): Generative AI hasn’t changed the core elements of learning: It’s still hard to become an expert data scientist][an-et-al-2026]
+
+   **Discussant:** Mine
+
+2. [Lopez-Miranda, Timbers & Alexander (2026): Prompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education][lopez-miranda-et-al-2026]
+
+   **Discussant:** Mine
+
+### January 22 — Reasoning and instructional design {#readings-2027-01-22}
+
+1. [Rao et al. (2026): Students’ Statistical Thinking When Using Generative AI: A Descriptive Case Study][rao-et-al-2026]
+
+   **Discussant:** Student 3
+
+2. [Yarnall et al. (2026): Rethinking the Future of Data Science Education: A Case for Thoughtful Design to Integrate AI into the College Classroom][yarnall-et-al-2026]
+
+   **Discussant:** Student 4
+
+### January 29 — Teaching statistical computing {#readings-2027-01-29}
+
+1. [Hassan et al. (2025): On Teaching Novices Computational Thinking by Utilizing Large Language Models Within Assessments][hassan-et-al-2025]
+
+   **Discussant:** Student 1
+
+2. [Bien & Mukherjee (2025): Generative AI for Data Science 101: Coding Without Learning to Code][bien-mukherjee-2025]
+
+   **Discussant:** Student 3
+
+### February 5 — Writing and assessment {#readings-2027-02-05}
+
+1. [DeLuca et al. (2025): Developing Students’ Statistical Expertise Through Writing in the Age of AI][deluca-et-al-2025]
+
+   **Discussant:** Student 2
+
+2. [Challen & Zilles (2026): Scalable Conversational Assessment: Chat-Based Exams with a Two-Agent LLM Pipeline (preprint)][challen-zilles-2026]
+
+   **Discussant:** Student 4
+
+**Discussion resource:**
+
+- [In-class peer feedback on teaching drafts](#peer-review)
+
+### February 12 — Responsible AI collaboration {#readings-2027-02-12}
+
+1. [Herdağdelen, Joren & Tamkin (2026): How AI agents shape experts’ judgment calls (Anthropic Research report)][herdagdelen-et-al-2026]
+
+   **Discussant:** Student 1
+
+2. [Levine (2026): Facilitating a Collaborative Relationship between Generative AI and the Statistics Student][levine-2026]
+
+   **Discussant:** Student 2
+
+### February 19 — Curriculum and professional practice {#readings-2027-02-19}
+
+1. [Delaney, Naranjo & Stein (2026): Adapting Collegiate Data Science Curricula for LLMs, Generative AI, and Beyond: Insights From Industry Professionals][delaney-et-al-2026]
+
+   **Discussant:** Mine
+
+**Discussion resource:**
+
+- [Discussion: Revisit the MIT recommendations. Which would you endorse, revise, or reject based on the course readings?][revisit-mit-recommendations]
+
+:::
+
+## Assignments {#assignments}
+
+Build a small teaching portfolio for a statistics or data science course you are scheduled to teach or would like to teach: a course AI policy and one assessment or classroom activity. Use the same course throughout so that both pieces support a consistent set of learning goals. Briefly describe the students and course context when submitting your first draft. You are encouraged to adapt materials you already have.
+
+This is one evolving portfolio: use feedback from Mine and your classmates to revise your work throughout the course. Submit each milestone on the Thursday before class so that Mine can review it and bring feedback to Friday's discussion.
+
+::: {.portfolio-deadlines #portfolio-deadlines}
+All submissions are due at **12:00 PM** on the dates below.
+
+| Milestone | Due date |
+|---|---|
+| [AI policy draft](#ai-policy) | Thu, Jan 21 |
+| [Teaching piece draft](#teaching-piece) | Thu, Feb 4 |
+| [Final teaching portfolio](#final-portfolio) | Thu, Feb 18 |
+:::
+
+### Course AI policy {#ai-policy}
+
+Draft a **half-page to one-page, student-facing AI policy** for your chosen course. Address:
+
+- Which AI uses are permitted, required, or prohibited, illustrated with two concrete course examples.
+- How students should acknowledge AI assistance and ask questions when expectations are unclear.
+- An alternative for students who cannot or prefer not to use a tool, and how you will communicate your own AI use.
+
+Make the policy specific enough that a student could use it to decide what to do on an actual assignment. Use feedback from Mine to revise it for the final portfolio.
+
+### Teaching piece {#teaching-piece}
+
+Create or adapt **one assessment or classroom activity**, approximately **1–2 pages**, for the same course. It may incorporate AI, ask students to critique AI output, or deliberately create an AI-free learning experience. Include:
+
+- One clear learning goal and ready-to-use student instructions.
+- Expectations for AI use that are consistent with your course policy.
+- A short set of grading criteria or a check for understanding that would help you see whether students have achieved the learning goal.
+
+Keep the scope small: a single exercise, an assignment component, or a 15–20-minute activity is enough. Share your draft with Mine and your assigned peer reviewer before the February 5 meeting.
+
+### In-class peer feedback {#peer-review}
+
+On **February 5**, exchange brief feedback on your teaching drafts during class. Give your partner three bullet points: one strength, one question about how the task reveals student understanding, and one concrete suggestion. There is no separate written submission to Mine.
+
+| Reviewer | Teaching piece to review |
+|---|---|
+| Student 1 | Student 2 |
+| Student 2 | Student 3 |
+| Student 3 | Student 4 |
+| Student 4 | Student 1 |
+
+Use the feedback you receive to revise your teaching piece for the final portfolio.
+
+### Final teaching portfolio {#final-portfolio}
+
+Submit approximately **3–4 pages total**, containing:
+
+1. **Your revised course AI policy.**
+2. **Your revised assessment or classroom activity**, with its brief grading criteria or check for understanding.
+3. **A reflection of 200–250 words.** Explain how your two pieces support learning, connect one design choice to a course reading, and describe one change you made in response to feedback. Briefly acknowledge any AI assistance and how you checked the resulting work.
+
+We will consider the portfolio as a whole, focusing on alignment with learning goals, clarity and usability, thoughtful decisions about AI, and revision in response to feedback.
+
+<!-- Shared paper links: update each URL here once. -->
+
+[mit-2026]: https://aiandeducation.mit.edu/report/
+[an-et-al-2026]: https://beanumber.github.io/aalac2026/manuscript/
+[lopez-miranda-et-al-2026]: https://hdsr.mitpress.mit.edu/pub/xv4hxs7u/release/2
+[rao-et-al-2026]: https://doi.org/10.1080/26939169.2025.2596684
+[yarnall-et-al-2026]: https://sigcse2026.sigcse.org/details/sigcse-ts-2026-Papers/171/Rethinking-the-Future-of-Data-Science-Education-A-Case-for-Thoughtful-Design-to-Inte
+[hassan-et-al-2025]: https://doi.org/10.1145/3641554.3701906
+[bien-mukherjee-2025]: https://doi.org/10.1080/26939169.2024.2432397
+[deluca-et-al-2025]: https://doi.org/10.1080/26939169.2025.2497547
+[challen-zilles-2026]: https://arxiv.org/abs/2611.17220
+[herdagdelen-et-al-2026]: https://www.anthropic.com/research/agents-judgment-calls
+[levine-2026]: https://doi.org/10.1080/00031305.2025.2608724
+[delaney-et-al-2026]: https://hdsr.mitpress.mit.edu/pub/xusdjl9l/release/2
+[revisit-mit-recommendations]: https://aiandeducation.mit.edu/report/#3-recommendations
