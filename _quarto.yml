@@ -1,3 +1,6 @@
+metadata-files:
+  - data/schedule.yml
+
 project:
   type: website
   output-dir: _site # Matches the artifact path in .github/workflows/publish.yml.
@@ -7,17 +10,29 @@ project:
     - fonts/
 
 website:
-  title: STA 790
+  title: STA 790-1
+  llms-txt: true
+  draft-mode: unlinked
   site-url: https://sta790-1-s27.github.io
-  description: "STA 790: Teaching Statistics and Data Science in the Age of AI: Content, Pedagogy, and Practice. Spring 2027, Duke University."
+  description: "STA 790-1: Teaching Statistics and Data Science in the Age of AI: Content, Pedagogy, and Practice. Spring 2027, Duke University."
   search: true
+
+  repo-url: https://github.com/sta790-1-s27/sta790-1-s27.github.io
+  repo-actions: [edit, issue]
+
+  open-graph: true
+
   sidebar:
     id: course
-    title: STA 790
-    header: |
-      [Spring 2027 · Duke University]{.sidebar-term}
+    logo: sta790-logo-hex.png
+    logo-alt: STA 790-1 course logo
+    pinned: true
+    align: center
+    tools:
+      - icon: github
+        href: https://github.com/sta790-1-s27/sta790-1-s27.github.io
+        text: Course repository
     style: docked
-    border: true
     collapse-level: 2
     contents:
       - section: Course information
@@ -33,7 +48,7 @@ website:
           - text: Assignments
             href: index.qmd#assignments
   page-footer:
-    left: STA 790 · Spring 2027 · Duke University
+    left: "&copy; Copyright 2026, Mine Çetinkaya-Rundel"
     right: Built with 🩶 and [Quarto](https://quarto.org)
 
 format:
@@ -42,14 +57,15 @@ format:
       - cosmo
       - brand
     css: styles.css
+    include-after-body:
+      text: |
+        <script src="schedule.js"></script>
     toc: false
     lang: en
     anchor-sections: false
     grid:
-      sidebar-width: 235px
       body-width: 1250px
       margin-width: 0px
-      gutter-width: 2rem
 
 filters:
   - filters/course.lua

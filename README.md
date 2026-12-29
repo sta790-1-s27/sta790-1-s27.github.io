@@ -22,45 +22,52 @@ Quarto is the only build dependency.
 
 ## Edit the course
 
-**All course content is ordinary Markdown in `index.qmd`:** the header, calendar
-entries, readings, discussants, assignment descriptions, and deadline table.
-Paper URLs are defined once as reference links at the bottom of the document and
-shared by the calendar and full reading citations.
+Edit the header, syllabus, assignment descriptions, and assignment deadline table
+in `index.qmd`.
+
+Edit `data/schedule.yml` for the calendar and full reading citations. Both views
+use the same dates, themes, paper links, and discussants, so changes only need to
+be made once. `_quarto.yml` loads this file as project metadata.
 
 The other source files control presentation:
 
 - `_quarto.yml`: site navigation, metadata, footer, and build settings.
 - `_brand.yml`: color palette, typography, and bundled font definitions.
 - `styles.css`: course layout and responsive sizing.
+- `schedule.js`: hover, click, and keyboard behavior for the schedule info icon.
 - `fonts/`: bundled Atkinson Hyperlegible font files and their license.
-- `filters/course.lua`: a small layout filter that arranges dated Markdown blocks
-  into calendar rows. It contains no course descriptions or reading information.
+- `filters/course.lua`: generates the calendar and Readings section from YAML.
+  It contains no course descriptions or reading information.
 
-## Edit the calendar
+## Edit the calendar and readings
 
-The calendar is a collection of dated Markdown blocks inside the
-`.course-calendar` block in `index.qmd`. For example:
+`data/schedule.yml` contains the calendar bounds and caption, a `meetings` list,
+and a `deadlines` list. Each meeting has a date, theme, and readings:
 
-```markdown
-::: {.calendar-event date="2027-01-22"}
-**Reasoning and instructional design**
-
-- [Rao et al. 2026][rao-et-al-2026]
-  [Discussant: Student 3]{.reading-discussant}
-:::
+```yaml
+- date: "2027-01-22"
+  theme: Reasoning and instructional design
+  readings:
+    - label: Rao et al. 2026
+      citation: "Rao et al. (2026): Students’ Statistical Thinking When Using Generative AI: A Descriptive Case Study"
+      url: https://doi.org/10.1080/26939169.2025.2596684
+      discussant: Student 3
 ```
 
-Edit the text like any other Markdown. Changing the `date` moves the entry to
-that calendar cell. Dates must use `YYYY-MM-DD` and fall on a weekday within the
-calendar's `start` and `end` dates. The filter generates Monday–Friday columns
-and a row for each week, including partial weeks at each end. The calendar
-scrolls horizontally on narrow screens.
-
-Deadline entries use the additional `.deadline-event` class. Their link points
-to the corresponding assignment heading. Edit deadline dates in both the dated
-calendar entry and the assignment deadline table. If you change a discussant or
-move a paper, update its calendar entry and its full entry in the Readings section.
+`label` is the short calendar link; `citation` is the full link text in Readings.
+Optional `resources` use a short `label`, a longer `description`, and a `url`.
 Keep student discussants in ascending numerical order within each meeting.
+List meetings in chronological order; changing a meeting date moves it to the
+corresponding calendar cell and updates its heading in Readings.
+
+Use quoted `YYYY-MM-DD` dates. Dates must be weekdays within the calendar's
+`start` and `end` bounds. The filter checks these constraints and generates
+Monday–Friday columns with a row for each week. The calendar scrolls horizontally
+on narrow screens.
+
+Each deadline has a `date`, `label`, `url` (usually an assignment anchor such as
+`"#ai-policy"`), and `time`. When changing deadlines, also update the ordinary
+Markdown deadline table in the Assignments section of `index.qmd`.
 
 ## Colors
 

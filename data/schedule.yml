@@ -1,0 +1,95 @@
+schedule:
+  start: "2027-01-08"
+  end: "2027-02-19"
+  caption: Schedule, January 8 – February 19, 2027. Weeks run Monday through Friday. Classes meet Fridays, 10:05 AM–11:20 AM.
+  meetings:
+    - date: "2027-01-08"
+      theme: AI in education
+      readings:
+        - label: MIT 2026
+          citation: "MIT (2026): Report of the Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training — Sections 1–2 (Introduction and Guiding Principles)"
+          url: https://aiandeducation.mit.edu/report/
+          discussant: Mine
+    - date: "2027-01-15"
+      theme: Learning and expertise
+      readings:
+        - label: An et al. 2026
+          citation: "An et al. (2026, manuscript): Generative AI hasn’t changed the core elements of learning: It’s still hard to become an expert data scientist"
+          url: https://beanumber.github.io/aalac2026/manuscript/
+          discussant: Mine
+        - label: Lopez-Miranda et al. 2026
+          citation: "Lopez-Miranda, Timbers & Alexander (2026): Prompting the Professoriate: A Qualitative Study of Instructor Perspectives on LLMs in Data Science Education"
+          url: https://hdsr.mitpress.mit.edu/pub/xv4hxs7u/release/2
+          discussant: Mine
+    - date: "2027-01-22"
+      theme: Reasoning and instructional design
+      readings:
+        - label: Rao et al. 2026
+          citation: "Rao et al. (2026): Students’ Statistical Thinking When Using Generative AI: A Descriptive Case Study"
+          url: https://doi.org/10.1080/26939169.2025.2596684
+          discussant: Student 3
+        - label: Yarnall et al. 2026
+          citation: "Yarnall et al. (2026): Rethinking the Future of Data Science Education: A Case for Thoughtful Design to Integrate AI into the College Classroom"
+          url: https://sigcse2026.sigcse.org/details/sigcse-ts-2026-Papers/171/Rethinking-the-Future-of-Data-Science-Education-A-Case-for-Thoughtful-Design-to-Inte
+          discussant: Student 4
+    - date: "2027-01-29"
+      theme: Teaching statistical computing
+      readings:
+        - label: Hassan et al. 2025
+          citation: "Hassan et al. (2025): On Teaching Novices Computational Thinking by Utilizing Large Language Models Within Assessments"
+          url: https://doi.org/10.1145/3641554.3701906
+          discussant: Student 1
+        - label: Bien & Mukherjee 2025
+          citation: "Bien & Mukherjee (2025): Generative AI for Data Science 101: Coding Without Learning to Code"
+          url: https://doi.org/10.1080/26939169.2024.2432397
+          discussant: Student 3
+    - date: "2027-02-05"
+      theme: Writing and assessment
+      readings:
+        - label: DeLuca et al. 2025
+          citation: "DeLuca et al. (2025): Developing Students’ Statistical Expertise Through Writing in the Age of AI"
+          url: https://doi.org/10.1080/26939169.2025.2497547
+          discussant: Student 2
+        - label: Challen & Zilles 2026
+          citation: "Challen & Zilles (2026): Scalable Conversational Assessment: Chat-Based Exams with a Two-Agent LLM Pipeline (preprint)"
+          url: https://arxiv.org/abs/2611.17220
+          discussant: Student 4
+      resources:
+        - label: Peer feedback
+          description: In-class peer feedback on teaching drafts
+          url: "#peer-review"
+    - date: "2027-02-12"
+      theme: Responsible AI collaboration
+      readings:
+        - label: Herdağdelen et al. 2026
+          citation: "Herdağdelen, Joren & Tamkin (2026): How AI agents shape experts’ judgment calls (Anthropic Research report)"
+          url: https://www.anthropic.com/research/agents-judgment-calls
+          discussant: Student 1
+        - label: Levine 2026
+          citation: "Levine (2026): Facilitating a Collaborative Relationship between Generative AI and the Statistics Student"
+          url: https://doi.org/10.1080/00031305.2025.2608724
+          discussant: Student 2
+    - date: "2027-02-19"
+      theme: Curriculum and professional practice
+      readings:
+        - label: Delaney et al. 2026
+          citation: "Delaney, Naranjo & Stein (2026): Adapting Collegiate Data Science Curricula for LLMs, Generative AI, and Beyond: Insights From Industry Professionals"
+          url: https://hdsr.mitpress.mit.edu/pub/xusdjl9l/release/2
+          discussant: Mine
+      resources:
+        - label: Revisit MIT recommendations
+          description: "Discussion: Revisit the MIT recommendations. Which would you endorse, revise, or reject based on the course readings?"
+          url: https://aiandeducation.mit.edu/report/#3-recommendations
+  deadlines:
+    - date: "2027-01-21"
+      label: AI policy draft
+      url: "#ai-policy"
+      time: "12:00 PM"
+    - date: "2027-02-04"
+      label: Teaching piece draft
+      url: "#teaching-piece"
+      time: "12:00 PM"
+    - date: "2027-02-18"
+      label: Final teaching portfolio
+      url: "#final-portfolio"
+      time: "12:00 PM"
